@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { notFound } from 'next/navigation';
 import Link from 'next/link';
 
 import {
@@ -8,7 +9,6 @@ import {
   getRepoChainServiceGlobal,
   getRepoChains,
 } from '@/app/actions/repos';
-import NotFound from '@/app/chains/[chain]/not-found';
 import StatusSwitch from '@/app/chains/[chain]/status-switch';
 import Tabs from '@/app/chains/[chain]/tabs';
 import WalletStakeButtons from '@/app/components/chain-list/wallet-stake-buttons';
@@ -21,7 +21,7 @@ interface OwnProps {
 const ChainPage = async (props: OwnProps) => {
   const { chain } = await props.params;
   const data = await getChain(chain);
-  if (!data) return <NotFound chain={chain} />;
+  if (!data) notFound();
 
   const allChains: IChainConfig[] = await getRepoChains();
 

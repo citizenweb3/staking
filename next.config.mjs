@@ -10,6 +10,14 @@ const nextConfig = {
       },
     ],
   },
+  async rewrites() {
+    return [
+      {
+        source: '/.well-known/cosmos-registry.json',
+        destination: '/api/cosmos-registry',
+      },
+    ];
+  },
 };
 
 export default nextConfig;

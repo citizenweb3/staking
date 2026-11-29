@@ -2,13 +2,19 @@ import Link from 'next/link';
 import { FC } from 'react';
 
 interface OwnProps {
-  chain: string;
+  chain?: string;
 }
 const NotFound: FC<OwnProps> = ({ chain }) => (
   <div>
     <div className="text-base">
       <div>
-        Mainnet <span className="text-xl font-bold">{chain}</span> was not found!
+        {chain ? (
+          <>
+            Mainnet <span className="text-xl font-bold">{chain}</span> was not found!
+          </>
+        ) : (
+          <>Mainnet was not found!</>
+        )}
       </div>
       <div>
         try to fine one{' '}

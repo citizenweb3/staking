@@ -47,8 +47,9 @@ export const getChain = async (chainName: string): Promise<TChainItem | undefine
   const chains = await getRepoChains();
   const registry = await getRegistryChain(chainName);
   const chainConfig = chains.find((n) => n.name === chainName);
+  if (!chainConfig) return undefined;
   const chain = Object.assign(registry ?? {}, chainConfig) as TChainItem;
-  cache.set(`github/${chainName}`, chain, 10);
+  cache.set(`chain/${chainName}`, chain, 10);
 
   return chain;
 };

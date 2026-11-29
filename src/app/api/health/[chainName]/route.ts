@@ -16,7 +16,7 @@ export async function GET(req: Request, ctx: { params: Promise<{ chainName: stri
                 Date.now() - Date.parse(result.result.sync_info.latest_block_time) <= 50000
               );
             })) as boolean)
-        : NextResponse.json({ status: false }),
+        : false,
     });
   } catch {
     return NextResponse.json({ status: false });
