@@ -1,0 +1,223 @@
+{
+  "manifest_version": "1.0.0",
+  "provider": {
+    "name": "Citizen Web3",
+    "website": "https://citizenweb3.com"
+  },
+  "chains": [
+    {
+      "chain_id": "cosmoshub-4",
+      "apis": {
+        "rpc": [
+          {
+            "address": "https://rpc.cosmoshub-4.citizenweb3.com"
+          },
+          {
+            "address": "https://rpc.cosmoshub-4-archive.citizenweb3.com:443",
+            "archive": true
+          }
+        ],
+        "rest": [
+          {
+            "address": "https://api.cosmoshub-4.citizenweb3.com:443"
+          },
+          {
+            "address": "https://api.cosmoshub-4-archive.citizenweb3.com:443",
+            "archive": true
+          }
+        ],
+        "grpc": [
+          {
+            "address": "grpc.cosmoshub-4.citizenweb3.com:443"
+          },
+          {
+            "address": "grpc.cosmoshub-4-archive.citizenweb3.com:443",
+            "archive": true
+          }
+        ]
+      },
+      "peers": {
+        "seeds": [
+          {
+            "id": "d567c93fa5b646c8cca8ba0a2d7499bca6aeba52",
+            "address": "mainnet.seednode.citizenweb3.com:26656"
+          }
+        ],
+        "persistent_peers": [
+          {
+            "id": "d567c93fa5b646c8cca8ba0a2d7499bca6aeba52",
+            "address": "78.46.79.242:26656"
+          }
+        ]
+      }
+    },
+    {
+      "chain_id": "atomone-1",
+      "apis": {
+        "rpc": [
+          {
+            "address": "https://rpc.atomone.citizenweb3.com:443"
+          },
+          {
+            "address": "https://rpc.atomone-archive.citizenweb3.com:443",
+            "archive": true
+          }
+        ],
+        "rest": [
+          {
+            "address": "https://api.atomone.citizenweb3.com"
+          },
+          {
+            "address": "https://api.atomone-archive.citizenweb3.com",
+            "archive": true
+          }
+        ],
+        "grpc": [
+          {
+            "address": "grpc.atomone.citizenweb3.com:443"
+          },
+          {
+            "address": "grpc.atomone-archive.citizenweb3.com:443",
+            "archive": true
+          }
+        ]
+      },
+      "peers": {
+        "seeds": [
+          {
+            "id": "57e11247cd5c12420c37e68fe3157bc51ca84ca3",
+            "address": "mainnet.seednode.citizenweb3.com:26756"
+          }
+        ],
+        "persistent_peers": [
+          {
+            "id": "57e11247cd5c12420c37e68fe3157bc51ca84ca3",
+            "address": "78.46.79.242:26756"
+          }
+        ]
+      }
+    },
+    {
+      "chain_id": "axone-1",
+      "apis": {
+        "rpc": [
+          {
+            "address": "https://rpc.axone.citizenweb3.com"
+          }
+        ],
+        "rest": [
+          {
+            "address": "https://api.axone.citizenweb3.com"
+          }
+        ],
+        "grpc": [
+          {
+            "address": "grpc.axone.citizenweb3.com:443"
+          }
+        ]
+      },
+      "peers": {
+        "seeds": [
+          {
+            "id": "b4629105b507792188a79fdb70f03262507cb5fc",
+            "address": "mainnet.seednode.citizenweb3.com:17656"
+          }
+        ]
+      }
+    },
+    {
+      "chain_id": "gravity-bridge-3",
+      "apis": {
+        "rpc": [
+          {
+            "address": "https://rpc.gravity.citizenweb3.com"
+          }
+        ],
+        "rest": [
+          {
+            "address": "https://api.gravity.citizenweb3.com"
+          }
+        ],
+        "grpc": [
+          {
+            "address": "grpc.gravity.citizenweb3.com:443"
+          }
+        ]
+      }
+    },
+    {
+      "chain_id": "althea_258432-1",
+      "apis": {
+        "rpc": [
+          {
+            "address": "https://rpc.althea.citizenweb3.com"
+          }
+        ],
+        "rest": [
+          {
+            "address": "https://api.althea.citizenweb3.com"
+          }
+        ],
+        "grpc": [
+          {
+            "address": "grpc.althea.citizenweb3.com:443"
+          }
+        ]
+      }
+    },
+    {
+      "chain_id": "uptick_117-1",
+      "apis": {
+        "rpc": [
+          {
+            "address": "https://rpc.uptick.citizenweb3.com"
+          }
+        ],
+        "rest": [
+          {
+            "address": "https://api.uptick.citizenweb3.com"
+          }
+        ],
+        "grpc": [
+          {
+            "address": "grpc.uptick.citizenweb3.com:443"
+          }
+        ]
+      },
+      "peers": {
+        "seeds": [
+          {
+            "id": "bddaa78825892bde04b5aa8f28b95a072a50eaf9",
+            "address": "mainnet.seednode.citizenweb3.com:29656"
+          }
+        ],
+        "persistent_peers": [
+          {
+            "id": "bddaa78825892bde04b5aa8f28b95a072a50eaf9",
+            "address": "78.46.79.242:29656"
+          }
+        ]
+      }
+    },
+    {
+      "chain_id": "nyx",
+      "apis": {
+        "rpc": [
+          {
+            "address": "https://rpc.nym.citizenweb3.com"
+          }
+        ],
+        "rest": [
+          {
+            "address": "https://api.nym.citizenweb3.com"
+          }
+        ],
+        "grpc": [
+          {
+            "address": "https://grpc.nym.citizenweb3.com"
+          }
+        ]
+      }
+    }
+  ]
+}
