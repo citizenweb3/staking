@@ -17,12 +17,8 @@
   <summary>Relayers</summary>
   Cosmoshub <-> Osmosis<br>
   Cosmoshub <-> Neutron<br>
-  Cosmoshub <-> Stride<br>
   Cosmoshub <-> Gravity-Bridge<br>
-  Cosmoshub <-> Bostrom<br>
-  Cosmoshub <-> Namada<br>
-  <a href="https://www.mintscan.io/cosmos/address/cosmos12mchf67y67y3xnk2tkzkxa67w3vmhxjsuhq6tz">Our wallet</a><br>
-  <a href="https://www.mintscan.io/cosmos/address/cosmos1fl92605jdx79tu0hcynzy0fxmvrjaehvvkce03">Our wallet on Namada relayer</a>
+  <a href="https://www.mintscan.io/cosmos/address/cosmos12mchf67y67y3xnk2tkzkxa67w3vmhxjsuhq6tz">Our wallet</a>
 </details>
 <br>
 <details>

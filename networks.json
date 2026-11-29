@@ -47,101 +47,6 @@
     ]
   },
   {
-    "name": "namada",
-    "type": "mainnet",
-    "category": [
-      "Privacy"
-    ],
-    "provision": [
-      "Validator",
-      "Explorer",
-      "Indexer",
-      "Staking-Interface",
-      "Snapshot",
-      "Relayers",
-      "Endpoints",
-      "Seed/Peers"
-    ],
-    "title": "Namada",
-    "icon": "https://raw.githubusercontent.com/citizenweb3/staking/refs/heads/chain-images/namada/namada.svg",
-    "stake": "https://namadillo.citizenweb3.com/staking",
-    "explorer": "https://validatorinfo.com/networks/17/overview",
-    "website": "https://namada.net",
-    "codebase": {
-      "git_repo": "https://github.com/namada-net/namada"
-    },
-    "chain_id": "namada.5f5de2dd1b88cba30586420",
-    "horcrux": true,
-    "shi": true,
-    "otgi": true,
-    "endpoints": {
-      "rpc": "https://rpc.namada.citizenweb3.com",
-      "archive rpc": "https://rpc.namada-archive.citizenweb3.com/",
-      "indexer": "https://indexer.namada.citizenweb3.com/",
-      "MASP indexer": "https://masp-indexer.namada.citizenweb3.com/",
-      "namadillo": "https://namadillo.citizenweb3.com/",
-      "seed/peer": "tcp://509f1e843cf881650a4151aa804ddd7a7188e88f@195.201.197.246:32656"
-    },
-    "generatedServices": [],
-    "twitter": "https://twitter.com/namada",
-    "services": [
-      "public-goods",
-      "peers",
-      "snapshot",
-      "indexer-snapshot",
-      "masp-snapshot"
-    ],
-    "wallets": [
-      { "name": "Namadillo", "url": "https://namadillo.citizenweb3.com/staking" }
-    ]
-  },
-  {
-    "name": "stride",
-    "type": "mainnet",
-    "category": [
-      "DeFi"
-    ],
-    "provision": [
-      "Validator",
-      "Governor",
-      "Explorer",
-      "Snapshot",
-      "Relayers",
-      "Endpoints",
-      "Seed/Peers"
-    ],
-    "title": "Stride",
-    "icon": "https://raw.githubusercontent.com/cosmos/chain-registry/refs/heads/master/stride/images/strd.svg",
-    "stake": "https://explorer.bronbro.io/stride/staking/stridevaloper1m77eksxfz9q50qejnqf720sns7q0xtx8gf36rj",
-    "explorer": "https://validatorinfo.com/networks/5/overview",
-    "horcrux": true,
-    "shi": true,
-    "otgi": true,
-    "endpoints": {
-      "rpc": "https://rpc.stride.citizenweb3.com",
-      "rest": "https://api.stride.citizenweb3.com",
-      "grpc": "grpc.stride.citizenweb3.com",
-      "grpcweb": "grpcweb.strdie.citizenweb3.com",
-      "seed/peer": "aab3f03bfb030244e018f20681b2ac6b9ad0d0f7@mainnet.seednode.citizenweb3.com:30656"
-    },
-    "generatedServices": [],
-    "twitter": "https://twitter.com/stride_zone",
-    "services": [
-      "public-goods",
-      "peers",
-      "snapshot"
-    ],
-    "validator_address": "stridevaloper1m77eksxfz9q50qejnqf720sns7q0xtx8gf36rj",
-    "mintscan_name": "stride",
-    "wallets": [
-      { "name": "Keplr", "url": "https://wallet.keplr.app/?modal=staking&chain=stride-1&validator_address=stridevaloper1m77eksxfz9q50qejnqf720sns7q0xtx8gf36rj&step_id=3&action_id=stake" },
-      { "name": "Leap", "url": "https://cosmos.leapwallet.io/staking/chain/stride-1" },
-      { "name": "Cosmostation", "url": "https://wallet.cosmostation.io/staking" },
-      { "name": "Mintscan", "url": "https://mintscan.io/stride/validators/stridevaloper1m77eksxfz9q50qejnqf720sns7q0xtx8gf36rj" },
-      { "name": "Ping.pub", "url": "https://ping.pub/stride/staking/stridevaloper1m77eksxfz9q50qejnqf720sns7q0xtx8gf36rj" }
-    ]
-  },
-  {
     "name": "atomone",
     "type": "mainnet",
     "category": [
@@ -183,39 +88,6 @@
     "wallets": [
       { "name": "Keplr", "url": "https://wallet.keplr.app/?modal=staking&chain=atomone-1&validator_address=atonevaloper1e859xaue4k2jzqw20cv6l7p3tmc378pcclyn60&step_id=3&action_id=stake" },
       { "name": "Ping.pub", "url": "https://ping.pub/atomone/staking/atonevaloper1e859xaue4k2jzqw20cv6l7p3tmc378pcclyn60" }
-    ]
-  },
-  {
-    "name": "bostrom",
-    "type": "mainnet",
-    "category": [
-      "AI"
-    ],
-    "provision": [
-      "Validator",
-      "Explorer",
-      "Relayers"
-    ],
-    "title": "Bostrom",
-    "icon": "https://raw.githubusercontent.com/cosmos/chain-registry/refs/heads/master/bostrom/images/boot.svg",
-    "stake": "https://wallet.keplr.app/?modal=staking&chain=bostrom&validator_address=bostromvaloper1f7nx65pmayfenpfwzwaamwas4ygmvalqj6dz5r&step_id=3&action_id=stake",
-    "explorer": "https://validatorinfo.com/networks/18/overview",
-    "horcrux": true,
-    "restake": true,
-    "shi": true,
-    "otgi": true,
-    "generatedServices": [],
-    "twitter": "https://twitter.com/BostromNet",
-    "services": [
-      "public-goods",
-      "peers",
-      "snapshot"
-    ],
-    "validator_address": "bostromvaloper1f7nx65pmayfenpfwzwaamwas4ygmvalqj6dz5r",
-    "wallets": [
-      { "name": "Keplr", "url": "https://wallet.keplr.app/?modal=staking&chain=bostrom&validator_address=bostromvaloper1f7nx65pmayfenpfwzwaamwas4ygmvalqj6dz5r&step_id=3&action_id=stake" },
-      { "name": "Restake", "url": "https://restake.app/bostrom/bostromvaloper1f7nx65pmayfenpfwzwaamwas4ygmvalqj6dz5r" },
-      { "name": "Ping.pub", "url": "https://ping.pub/bostrom/staking/bostromvaloper1f7nx65pmayfenpfwzwaamwas4ygmvalqj6dz5r" }
     ]
   },
   {
@@ -562,45 +434,6 @@
     ],
     "wallets": [
       { "name": "Aztec Staking", "url": "https://testnet.stake.aztec.network/providers/35" }
-    ]
-  },
-  {
-    "name": "axone-testnet",
-    "type": "testnet",
-    "category": [
-      "AI"
-    ],
-    "provision": [
-      "Validator",
-      "Explorer",
-      "Archive",
-      "Snapshot",
-      "Endpoints",
-      "Seed/Peers"
-    ],
-    "title": "Axone",
-    "chain_id": "axone-dentrite-1",
-    "icon": "https://raw.githubusercontent.com/citizenweb3/staking/refs/heads/chain-images/axone-testnet/axone.svg",
-    "stake": "https://explore.axone.xyz/Axone%20testnet/staking/axonevaloper1c3yfkydn9quv9ns6mkfrcgg489nrlwxd88yu9s",
-    "explorer": "https://validatorinfo.com/networks/16/overview",
-    "website": "https://axone.xyz",
-    "codebase": {
-      "git_repo": "https://github.com/axone-protocol"
-    },
-    "shi": true,
-    "otgi": true,
-    "endpoints": {
-      "rpc": "https://rpc.axone-testnet.citizenweb3.com",
-      "rest": "https://api.axone-testnet.citizenweb3.com",
-      "grpc": "grpc.axone-testnet.citizenweb3.com",
-      "seed/peer": "1027bd6727dd50c4878594b7018396ec5a4cf1cf@195.201.197.246:31656"
-    },
-    "generatedServices": [],
-    "twitter": "https://x.com/axonexyz",
-    "services": [
-      "public-goods",
-      "peers",
-      "snapshot"
     ]
   },
   {

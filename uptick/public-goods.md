@@ -14,17 +14,6 @@
 36099d48942a6e9b45d7c8fdde8e57f82486d6f4@mainnet.seednode.citizenweb3.com:29656
 </details>
 <br>
-<details>
-  <summary>Relayers</summary>
-</details>
-<br>
-<details>
-  <summary>Archive endpoints</summary>
-  RPC: <br>
-  API: <br>
-  GRPC: <br>
-</details>
-<br>
 
 # Tools and community
 
